@@ -1,0 +1,20 @@
+
+Order_ID,Order_Date,Product,Category,Region,Segment,Quantity,Sales,Profit
+ORD001,2025-01-10,Laptop,Electronics,South,Consumer,2,130000,22000
+ORD002,2025-01-15,Mobile,Electronics,North,Corporate,3,96000,18000
+ORD003,2025-02-05,Chair,Furniture,East,Consumer,4,34000,7000
+ORD004,2025-02-12,Headphones,Electronics,West,Consumer,5,12500,2500
+ORD005,2025-03-08,Desk,Furniture,South,Corporate,2,24000,5000
+ORD006,2025-03-20,Notebook,Stationery,North,Consumer,10,1200,300
+ORD007,2025-04-02,Backpack,Accessories,East,Small Business,4,7200,1800
+ORD008,2025-04-19,Monitor,Electronics,West,Corporate,3,45000,9000
+ORD009,2025-05-11,Laptop,Electronics,South,Corporate,1,65000,11000
+ORD010,2025-05-22,Chair,Furniture,North,Consumer,3,25500,5000
+ORD011,2025-06-04,Mobile,Electronics,East,Consumer,2,64000,12000
+ORD012,2025-06-18,Desk,Furniture,West,Small Business,3,36000,7500
+ORD013,2025-07-07,Headphones,Electronics,South,Consumer,8,20000,4000
+ORD014,2025-08-13,Backpack,Accessories,North,Corporate,5,9000,2200
+ORD015,2025-09-16,Monitor,Electronics,East,Corporate,2,30000,6000
+ORD016,2025-10-21,Laptop,Electronics,West,Consumer,2,130000,24000
+ORD017,2025-11-09,Notebook,Stationery,South,Small Business,20,2400,600
+ORD018,2025-12-15,Mobile,Electronics,North,Consumer,4,128000,24000
